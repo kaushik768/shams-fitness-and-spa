@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://share.google/CTfY9c7kg8IJtoOdf/sitemap.xml
